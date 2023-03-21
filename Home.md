@@ -3,6 +3,19 @@ Group Members:
 - Brendan McLaughlin
 - Jack Del Vecchio
 
+## Details
+- We intend to use a raspberry pi pico w to take the sensor data, process it, and display the statistics to a webpage.
+- A few sensors will be required to ensure that when the toothbrush is on someone is actually brushing their teeth. There a some cheap options for accelerometers and tilt sensors that would could combine together to sense brushing.
+- We are going to design a 3D printed case to hold the sensors, pico w, and battery that will slide onto an existing toothbrush.
+
+## Timeline
+- I already have a pico running a simple http server controlling the onboard LED.
+- We need to pick out the specific sensors and order them.
+- We need to wire up the circuit to read all of the data from the sensor/s.
+- Once the circuit is designed we can start building the case that will attach it to the toothbrush.
+- Once we have the circuit built and on the toothbrush we can focus more on the gamification of the device.
+
+
 ## Proposal 
 - For our project we want to create an IoT smart tooth brush that will accomplish the following:
  1. Use different sensors to gamify the act of brushing your teeth. We will gamify this task by using different motions sensors such as tilt sensors, gyroscopes, and/or accelerometers.
