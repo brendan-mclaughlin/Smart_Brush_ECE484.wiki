@@ -33,7 +33,6 @@ Group Members:
     import adafruit_requests
 ***
 - Code goes as the following:
-****
 ***
     url = "http://worldtimeapi.org/api/timezone/America/Chicago"
     pool = socketpool.SocketPool(wifi.radio)
@@ -45,4 +44,3 @@ Group Members:
     print(response_as_json['datetime'])
     print(response_as_json['day_of_week'])
 ***
-****
