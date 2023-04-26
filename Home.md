@@ -27,13 +27,12 @@ Group Members:
 ## Pico Code Examples
 - Getting date and time of Pico. The only concept of time that the Pico has is the time since boot. We must use an online API to get date and time of our specified region. We will be using [this website](http://worldtimeapi.org/) in order to get date and time.
 - Must use `import ssl import socketpool import adafruit_requests`
-- Code goes as the following `url = "http://worldtimeapi.org/api/timezone/America/Chicago"
-pool = socketpool.SocketPool(wifi.radio)
-requests = adafruit_requests.Session(pool, ssl.create_default_context())
-response = requests.get(url)
-#  packs the response into a JSON
-response_as_json = response.json()
-print(response_as_json)
-print()
-print(response_as_json['datetime'])
-print(response_as_json['day_of_week'])`
+- Code goes as the following `url = "http://worldtimeapi.org/api/timezone/America/Chicago"`
+`pool = socketpool.SocketPool(wifi.radio)`
+`requests = adafruit_requests.Session(pool, ssl.create_default_context())`
+`response = requests.get(url)`
+`response_as_json = response.json()`
+`print(response_as_json)`
+`print()`
+`print(response_as_json['datetime'])`
+`print(response_as_json['day_of_week'])`
