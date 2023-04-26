@@ -30,14 +30,14 @@ Group Members:
 - Code goes as the following:
 ****
 ***
-    `url = "http://worldtimeapi.org/api/timezone/America/Chicago"` 
-    `pool = socketpool.SocketPool(wifi.radio)`
-    `requests = adafruit_requests.Session(pool, ssl.create_default_context())`
-    `response = requests.get(url)`
-    `response_as_json = response.json()`
-    `print(response_as_json)`
-    `print()`
-    `print(response_as_json['datetime'])`
-    `print(response_as_json['day_of_week'])`
+    url = "http://worldtimeapi.org/api/timezone/America/Chicago"
+    pool = socketpool.SocketPool(wifi.radio)
+    requests = adafruit_requests.Session(pool, ssl.create_default_context())
+    response = requests.get(url)
+    response_as_json = response.json()
+    print(response_as_json)
+    print()
+    print(response_as_json['datetime'])
+    print(response_as_json['day_of_week'])
 ***
 ****
