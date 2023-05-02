@@ -24,7 +24,7 @@ Group Members:
 - By adding these features to a toothbrush, children will be more inclines to brush their teeth and will allow parents to track their kids' brushing habits.
 
 
-## Pico **MicroPython **Code Examples
+## Pico MicroPython Code Examples
  - Getting date and time of Pico. The only concept of time that the Pico has is the time since boot. We must use an online API to get date and time of our specified region. We will be using [this website](http://worldtimeapi.org/) in order to get date and time.
 - Must use:
 ***
