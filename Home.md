@@ -45,3 +45,4 @@ Group Members:
 
 ## Results 
 
+![](https://github.com/brendan-mclaughlin/Smart_Brush_ECE484/blob/main/mobile_photo.jpg)
