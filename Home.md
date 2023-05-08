@@ -48,7 +48,7 @@ Group Members:
 ![](https://github.com/brendan-mclaughlin/Smart_Brush_ECE484/blob/main/mobile_photo_cropped.jpg)
 
 ### Components 
-- Raspberry Pi Pico W ([https://www.amazon.com/Raspberry-Pre-Soldered-Microcontroller-Development-Dual-Core/dp/B08X7HN2VG/ref=asc_df_B08X7HN2VG/?tag=hyprod-20&linkCode=df0&hvadid=524643816709&hvpos=&hvnetw=g&hvrand=3933395681973497729&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9015640&hvtargid=pla-1243606057325&psc=1](Link) )
+- Raspberry Pi Pico W [https://www.amazon.com/Raspberry-Pre-Soldered-Microcontroller-Development-Dual-Core/dp/B08X7HN2VG/ref=asc_df_B08X7HN2VG/?tag=hyprod-20&linkCode=df0&hvadid=524643816709&hvpos=&hvnetw=g&hvrand=3933395681973497729&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9015640&hvtargid=pla-1243606057325&psc=1](Link)
 - LIS3DH Accelerometer ([https://www.digikey.com/en/products/detail/adafruit-industries-llc/2809/5774319?utm_adgroup=Evaluation%20Boards%20-%20Expansion%20Boards%2C%20Daughter%20Cards&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Product_Development%20Boards%2C%20Kits%2C%20Programmers&utm_term=&utm_content=Evaluation%20Boards%20-%20Expansion%20Boards%2C%20Daughter%20Cards&gclid=Cj0KCQjwu-KiBhCsARIsAPztUF1T8Q1AwmplHQ4H2rhk8RZokdOwzzO-hYO0pBMO4_GIGy4N9QP63dgaAk5mEALw_wcB](Link) )
 - 3.7 Lithium Ion Polymer Battery 350mAh ([https://www.digikey.com/en/products/detail/adafruit-industries-llc/4237/10244663?utm_adgroup=General&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Product_Zombie%20SKUs&utm_term=&utm_content=General&gclid=Cj0KCQjwu-KiBhCsARIsAPztUF0570W_lQOBN0m1NF4MZsLTthobuzaBzLnK0CyPi3W_SQXrFvfIBPEaAklIEALw_wcB](Link))
 
