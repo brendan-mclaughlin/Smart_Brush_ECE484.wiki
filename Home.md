@@ -26,14 +26,12 @@ Group Members:
 
 ## Pico MicroPython Code Examples
  - Getting date and time of Pico. The only concept of time that the Pico has is the time since boot. We must use an online API to get date and time of our specified region. We will be using [this website](http://worldtimeapi.org/) in order to get date and time.
-- Must use:
+- Code goes as the following:
 ***
     import ssl
     import socketpool 
     import adafruit_requests
-***
-- Code goes as the following:
-***
+
     url = "http://worldtimeapi.org/api/timezone/America/Chicago"
     pool = socketpool.SocketPool(wifi.radio)
     requests = adafruit_requests.Session(pool, ssl.create_default_context())
