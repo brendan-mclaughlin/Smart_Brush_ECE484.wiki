@@ -42,3 +42,6 @@ Group Members:
     print(response_as_json['datetime'])
     print(response_as_json['day_of_week'])
 ***
+
+## Results 
+
