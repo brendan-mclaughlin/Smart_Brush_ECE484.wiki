@@ -25,7 +25,7 @@ Group Members:
 
 
 ## Pico MicroPython Code Examples
- - Getting date and time of Pico. The only concept of time that the Pico has is the time since boot. We must use an online API to get date and time of our specified region. We will be using [this website](http://worldtimeapi.org/) in order to get date and time.
+ - Getting date and time of Pico. The only concept of time that the Pico has is the time since boot. We must use an online API to get date and time of our specified region. We will be pinging [this website](http://worldtimeapi.org/) in order to get date and time.
 - Code goes as the following:
 ***
     import ssl
@@ -52,4 +52,5 @@ Group Members:
 - LIS3DH Accelerometer [Link](https://www.digikey.com/en/products/detail/adafruit-industries-llc/2809/5774319?utm_adgroup=Evaluation%20Boards%20-%20Expansion%20Boards%2C%20Daughter%20Cards&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_Product_Development%20Boards%2C%20Kits%2C%20Programmers&utm_term=&utm_content=Evaluation%20Boards%20-%20Expansion%20Boards%2C%20Daughter%20Cards&gclid=Cj0KCQjwu-KiBhCsARIsAPztUF1T8Q1AwmplHQ4H2rhk8RZokdOwzzO-hYO0pBMO4_GIGy4N9QP63dgaAk5mEALw_wcB)
 - 3.7 Lithium Ion Polymer Battery 420mAh [Link](https://www.amazon.com/EEMB-1100mAh-Battery-Rechargeable-Connector/dp/B08FD39Y5R/ref=asc_df_B08FD39Y5R/?tag=hyprod-20&linkCode=df0&hvadid=507735921252&hvpos=&hvnetw=g&hvrand=18124578881141989132&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9015640&hvtargid=pla-1013606631553&th=1)
 - Mini Vibration Motors [Link](https://www.amazon.com/DIANN-Vibration-Button-Type-10mmx2-7mm-Appliances/dp/B0B4SK8M1C/ref=asc_df_B0B4SK8M1C/?tag=hyprod-20&linkCode=df0&hvadid=632166188309&hvpos=&hvnetw=g&hvrand=8182558457654350365&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9015640&hvtargid=pla-1944553480483&th=1)
+
 
