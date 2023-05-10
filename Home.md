@@ -46,6 +46,8 @@ Group Members:
 ## Results 
 
 ![](https://github.com/brendan-mclaughlin/Smart_Brush_ECE484/blob/main/mobile_photo_cropped.jpg)
+![](https://github.com/brendan-mclaughlin/Smart_Brush_ECE484/blob/main/PicoDiagramLabeled.jpg)
+
 
 ### Components 
 - Raspberry Pi Pico W [Link](https://www.amazon.com/Raspberry-Pre-Soldered-Microcontroller-Development-Dual-Core/dp/B08X7HN2VG/ref=asc_df_B08X7HN2VG/?tag=hyprod-20&linkCode=df0&hvadid=524643816709&hvpos=&hvnetw=g&hvrand=3933395681973497729&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9015640&hvtargid=pla-1243606057325&psc=1)
