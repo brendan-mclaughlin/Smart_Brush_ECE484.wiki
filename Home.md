@@ -46,7 +46,7 @@ Group Members:
 ## Results 
 
 ![](https://github.com/brendan-mclaughlin/Smart_Brush_ECE484/blob/main/mobile_photo_cropped.jpg)
-![](https://github.com/brendan-mclaughlin/Smart_Brush_ECE484/blob/main/picoDiagramLabeled.jpg)
+![Circuit Diagram](https://github.com/brendan-mclaughlin/Smart_Brush_ECE484/blob/main/picoDiagramLabeled.jpg)
 
 
 ### Components 
