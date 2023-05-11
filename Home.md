@@ -44,7 +44,7 @@ Group Members:
 ***
 
 ## Results 
-
+[![Final Demo](https://i3.ytimg.com/vi/YmngeI_SliU/maxresdefault.jpg)](https://www.youtube.com/watch?v=YmngeI_SliU)
 ![](https://github.com/brendan-mclaughlin/Smart_Brush_ECE484/blob/main/mobile_photo_cropped.jpg)
 ![Circuit Diagram](https://github.com/brendan-mclaughlin/Smart_Brush_ECE484/blob/main/picoDiagramLabeled.jpg)
 
